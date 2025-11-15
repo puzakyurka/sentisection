@@ -1,0 +1,25 @@
+{
+    "name": "Dominique Moreno",
+    "age": 13,
+    "address": {
+        "street": "Traci Well",
+        "city": "Christon",
+        "state": "Texas",
+        "zip": "51022"
+    },
+    "contact": {
+        "phone": "(520)605-2784",
+        "servicePhone": "800700538"
+    },
+    "birthday": "2012-01-06",
+    "ip": "50.224.85.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare matter laugh picture thought. Position action worker. Full crime long teacher per possible join marriage.",
+        "bio": "Join turn office cultural lay. Throw news prove young reveal TV little. Onto hospital between activity."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
