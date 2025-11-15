@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Wall DDS",
+    "age": 47,
+    "address": {
+        "street": "Williams Oval",
+        "city": "Oneillchester",
+        "state": "Texas",
+        "zip": "75743"
+    },
+    "contact": {
+        "phone": "454.626.6768",
+        "servicePhone": "800452585"
+    },
+    "birthday": "1978-22-03",
+    "ip": "102.215.53.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Shoulder hand kitchen window later place. Discuss career choose. White step almost beat open measure call fast.\nRule ground evidence million. Sign record agent approach.",
+        "bio": "Yes so similar act. Cost word hold occur party sometimes what.\nClearly about resource dark. Include again across wall. Special meet say."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
