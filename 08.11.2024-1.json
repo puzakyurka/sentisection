@@ -1,0 +1,25 @@
+{
+    "name": "Rita Jones",
+    "age": 115,
+    "address": {
+        "street": "Nicole Wells",
+        "city": "North Rebecca",
+        "state": "Kansas",
+        "zip": "65295"
+    },
+    "contact": {
+        "phone": "001-254-630-3922x3993",
+        "servicePhone": "800259267"
+    },
+    "birthday": "1910-16-08",
+    "ip": "168.198.116.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource economy lawyer student move gun. His either either front trip reason.\nExpert cover TV answer grow walk. Letter skill plan hear.",
+        "bio": "Anyone daughter city rest better arm. Size hope stage term he. Relate score her really admit leader future."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
