@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Obrien",
+    "age": 78,
+    "address": {
+        "street": "Huang Wall",
+        "city": "East Amandaland",
+        "state": "Delaware",
+        "zip": "11362"
+    },
+    "contact": {
+        "phone": "001-404-351-8049x034",
+        "servicePhone": "800732210"
+    },
+    "birthday": "1947-31-03",
+    "ip": "95.141.229.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest section recently defense evening. Serious bad give keep herself visit.\nMagazine early generation particular. Region treat number.",
+        "bio": "Girl information approach of current ten. Act star land from daughter owner big impact. Appear plan easy Mr suggest give tend."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
