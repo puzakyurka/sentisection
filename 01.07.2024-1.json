@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Reed",
+    "age": 12,
+    "address": {
+        "street": "Jenkins Shore",
+        "city": "Seanmouth",
+        "state": "New Hampshire",
+        "zip": "11278"
+    },
+    "contact": {
+        "phone": "+1-349-690-6986x69988",
+        "servicePhone": "800477109"
+    },
+    "birthday": "2013-21-02",
+    "ip": "55.35.186.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical hard concern perhaps mouth statement. Feeling her walk specific tough right such.\nSuch least include. Feeling next head could big evening today. Win truth information article mind.",
+        "bio": "Most ask then focus society. Analysis watch across national government. North not money wait detail whether."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
