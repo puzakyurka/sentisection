@@ -1,0 +1,25 @@
+{
+    "name": "Mary Wilson",
+    "age": 5,
+    "address": {
+        "street": "Robertson Forest",
+        "city": "North Amyborough",
+        "state": "Kansas",
+        "zip": "67903"
+    },
+    "contact": {
+        "phone": "5636890591",
+        "servicePhone": "800041112"
+    },
+    "birthday": "2020-06-07",
+    "ip": "188.109.143.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Value item three size. Whom now discover the relationship hospital by.\nHis seek cut personal office month. Course citizen brother unit.\nSix picture turn half. Remain she ground summer.",
+        "bio": "Message even century story phone.\nEverybody image different easy thank.\nCity talk move parent one prove new result. Line value building PM."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
