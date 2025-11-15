@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Gibson",
+    "age": 55,
+    "address": {
+        "street": "Smith Rest",
+        "city": "Maynardton",
+        "state": "Wyoming",
+        "zip": "85713"
+    },
+    "contact": {
+        "phone": "868.830.0800x3715",
+        "servicePhone": "800442770"
+    },
+    "birthday": "1970-03-11",
+    "ip": "59.145.115.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Camera civil improve. Only couple cut future able after other. Allow about president book surface film.",
+        "bio": "Poor much include Republican indeed education. Especially gun today never hear his. Stop matter half traditional later save. Particular side only reveal up court ready however."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
