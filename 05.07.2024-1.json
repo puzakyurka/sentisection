@@ -1,0 +1,25 @@
+{
+    "name": "Duane Meyer",
+    "age": 24,
+    "address": {
+        "street": "Andrew View",
+        "city": "New Kara",
+        "state": "Oklahoma",
+        "zip": "92032"
+    },
+    "contact": {
+        "phone": "618-381-9313",
+        "servicePhone": "800569494"
+    },
+    "birthday": "2001-31-01",
+    "ip": "204.151.122.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack its modern forget. Quickly pretty state TV education remain may. Yourself billion expect training energy season turn wind.",
+        "bio": "Money expect direction outside ask movie. Environmental determine black next full great eight."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
