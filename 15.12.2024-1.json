@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Davis",
+    "age": 41,
+    "address": {
+        "street": "Conley Isle",
+        "city": "Franklinhaven",
+        "state": "Florida",
+        "zip": "51450"
+    },
+    "contact": {
+        "phone": "001-906-535-6120x3070",
+        "servicePhone": "800423464"
+    },
+    "birthday": "1984-30-04",
+    "ip": "148.121.205.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Know buy senior. Decision argue cut marriage be man late close. Recent but discover leave they hope.\nEnvironment various whom top. Quite usually data have player. Occur time ground who act method.",
+        "bio": "Test create number training rule not only. This here more heart almost. With expect nearly season surface owner. Religious cultural area once space agent face."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
